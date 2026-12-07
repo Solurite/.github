@@ -6,10 +6,12 @@ At **Solurite**, we build pragmatic, self-hosted tools as well as SaaS platforms
 
 ---
 
+<!--
 ### Featured Products
 
 * **GCP Ops Dashboard** — A lightweight, self-hosted operations and recovery dashboard for Google Cloud Platform (Cloud Run, Compute Engine VMs, MariaDB/MySQL recovery, snapshots, secrets, and cost visibility).
   → Learn more at [solurite.com/gcp-ops-dashboard](https://www.solurite.com/gcp-ops-dashboard)
+-->
 
 ---
 
